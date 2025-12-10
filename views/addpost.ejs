@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="/stylesheets/add.css">
+  <link rel="stylesheet" href="/stylesheets/header.css">
+</head>
+
+<body>
+  <% include ./partials/nav.ejs %>
+
+    <div class="mynewpost">
+      <h1>Create a New Post</h1>
+      <hr>
+      <form action="/upload" method="post" enctype="multipart/form-data">
+
+        <input hidden id="file-input" class="file-input" type="file" name="file">
+        <label for="file-input" class="custom-file-input">Choose File</label>
+        <span id="file-name" class="file-name">No file chosen</span>
+
+        <input type="text" name="filecaption" placeholder="Title">
+        <textarea name="description" id="" cols="30" rows="10" placeholder="Description"></textarea>
+        <button type="submit">Upload</button>
+      </form>
+    </div>
+
+    <script>
+      // Get the file input element
+      const fileInput = document.getElementById('file-input');
+
+      // Get the file name display element
+      const fileNameDisplay = document.getElementById('file-name');
+
+      // Add event listener to the file input to update file name display
+      fileInput.addEventListener('change', function () {
+        // Check if a file is selected
+        if (this.files.length > 0) {
+          // Update the file name display with the selected file name
+          fileNameDisplay.textContent = this.files[0].name;
+        } else {
+          // If no file is selected, display default text
+          fileNameDisplay.textContent = 'No file chosen';
+        }
+      });
+
+    </script>
+</body>
+
+</html>

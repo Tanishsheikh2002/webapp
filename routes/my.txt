@@ -1,0 +1,27 @@
+router.get('/createuser', async function (req, res, next) {
+  let createduser = await userModel.create({
+    username: "tanish",
+    password: "tanish",
+    posts: [],
+    email: "tanish@mail.com",
+    fullName: "tanish ahmed sheikh",
+  })
+  res.send(createduser);
+});
+
+router.get('/alluserpost', async function (req, res, next) {
+  let user = await userModel.findOne({_id: "660718d521940f46a78ea16f"})
+  .populate('posts');
+  res.send(user);
+});
+
+router.get('/createpost', async function (req, res, next) {
+  let createdpost = await postModel.create({
+    postText: "Hello kya haal chal",
+    user: "660718d521940f46a78ea16f"
+  })
+  let user = await userModel.findOne({_id: "660718d521940f46a78ea16f"});
+  user.posts.push(createdpost._id);
+  await user.save();
+  res.send("done");
+});

@@ -1,0 +1,103 @@
+body {
+  font-family: 'Pin-Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen-Sans, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', Ubuntu, Cantarell, 'Fira Sans', 'Droid Sans', 'Helvetica Neue', Helvetica, 'ヒラギノ角ゴ Pro W3', 'メイリオ', Meiryo, 'ＭＳ Ｐゴシック', Arial, sans-serif !important;;
+  background-color: #ffffff;
+  margin: 0;
+  padding: 0;
+  margin-top: 100px;
+}
+
+.containerhello {
+  max-width: 100%;
+  margin: 0 auto;
+  /* padding: 20px; */
+  background-color: #ffffff;
+  /* You'll need to replace this color with the appropriate shade of zinc-800 */
+  color: #ffffff;
+}
+
+.flex {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: start;
+}
+
+.cardhello {
+  background-color: #ffffff;
+  border-radius: 5px;
+  padding: 20px;
+  /* box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); */
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.profile-picture {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.profile-picture img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.name {
+  font-size: 35px;
+  font-weight: 630;
+  margin: 0;
+  color: #000000;
+}
+
+.username {
+  font-size: 15px;
+  color: #777;
+  margin: 5px 0;
+}
+
+.tagline{
+  color: #000000;
+  font-weight: 500;
+}
+
+.button {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #dadada;
+  color: #000000;
+  font-weight: 500;
+  text-decoration: none;
+  border-radius: 25px;
+  transition: background-color 0.3s;
+}
+button{
+  border: none;
+}
+
+.button:hover {
+  background-color: #c9c9c9;
+}
+
+.icon {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+span {
+  position: absolute;
+  width: 2.5rem;
+  height: 2.5rem;
+  bottom: 0;
+  right: 0;
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #dae0e7;
+  color: black;
+  cursor: pointer
+}
